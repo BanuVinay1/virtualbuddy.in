@@ -17,7 +17,7 @@ description: "Banu Vinay is a Microsoft Fabric data engineer and trainer in Beng
 
       <figure class="pipeline">
         <svg viewBox="0 0 1000 220" role="img" aria-labelledby="pipeTitle" xmlns="http://www.w3.org/2000/svg">
-          <title id="pipeTitle">A medallion data pipeline: sources flow into bronze, silver and gold lakehouse layers, then into Power BI, with Purview governing every stage.</title>
+          <title id="pipeTitle">A medallion data pipeline: sources flow into bronze, silver and gold lakehouse layers, then into Power BI, with Purview protecting the data and the OneLake catalog governing it at every stage.</title>
           <defs>
             <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
               <path d="M0,0 L10,5 L0,10 z" fill="#8B9C96"/>
@@ -25,7 +25,7 @@ description: "Banu Vinay is a Microsoft Fabric data engineer and trainer in Beng
           </defs>
           <!-- Purview bracket -->
           <path d="M40,30 L40,16 L960,16 L960,30" fill="none" stroke="#B07A1E" stroke-width="1.5"/>
-          <text x="500" y="12" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#B07A1E">Microsoft Purview: catalog, lineage, classification, sensitivity labels</text>
+          <text x="500" y="12" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#B07A1E">Microsoft Purview: sensitivity labels, DLP, classification · OneLake catalog: discovery, lineage</text>
 
           <!-- Sources -->
           <g font-family="IBM Plex Sans, sans-serif" font-size="14" fill="#3F5C54">
@@ -73,7 +73,7 @@ description: "Banu Vinay is a Microsoft Fabric data engineer and trainer in Beng
           <path d="M280,205 L720,205" stroke="#CFD8D3" stroke-width="1"/>
           <text x="500" y="196" text-anchor="middle" font-family="IBM Plex Sans, sans-serif" font-size="13" fill="#8B9C96">Fabric Lakehouse: Pipelines, Dataflows Gen2, Spark notebooks, Delta tables</text>
         </svg>
-        <figcaption>The shape most of my work takes. Sources land in bronze untouched, get cleaned and conformed in silver, and are modeled in gold for reporting. Purview sits across all of it.</figcaption>
+        <figcaption>The shape most of my work takes. Sources land in bronze untouched, get cleaned and conformed in silver, and are modeled in gold for reporting. Purview protects it and the OneLake catalog governs it, across all of it.</figcaption>
       </figure>
     </div>
 
@@ -264,7 +264,7 @@ description: "Banu Vinay is a Microsoft Fabric data engineer and trainer in Beng
         <div>
           <h3>Governance and security</h3>
           <ul>
-            <li>Microsoft Purview: Data Map, Unified Catalog</li>
+            <li>Microsoft Purview: sensitivity labels, DLP, audit · Fabric governance: OneLake catalog</li>
             <li>Sensitivity labels and encryption on Fabric items</li>
             <li>Purview protection policies for Fabric</li>
             <li>DLP, Content explorer, audit</li>
