@@ -8,6 +8,8 @@ repo: https://github.com/BanuVinay1/purview-fabric-lab
 image: /assets/img/scan-fabric-in-purview/cover.png
 ---
 
+<div class="callout"><p><strong>Update, December 2026:</strong> Microsoft is retiring Purview Data Governance, including the Data Map shown in this article. Support ends on 12 November 2027 and new accounts can no longer be created. These steps still work for existing accounts. Governance is moving to the OneLake catalog in Microsoft Fabric, and I'll cover that in upcoming posts.</p></div>
+
 Your data team builds in Fabric. Your governance team works in Purview. Out of the box, Purview knows nothing about your workspaces, lakehouses or tables. Connecting the two takes four places and about fifteen minutes, and one of the steps fails the first time for almost everyone.
 
 ## What you need
